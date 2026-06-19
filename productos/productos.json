@@ -55,6 +55,13 @@
       "precio": 95.00,
       "imagen": "111.png",
       "descripcion": "Reloj de pulsera con correa de acero inoxidable y esfera minimalista. Resistente al agua."
+    },
+    {
+      "id": 9,
+      "nombre": "Reloj Pulsera Clásico",
+      "precio": 95.00,
+      "imagen": "111.png",
+      "descripcion": "Reloj de pulsera con correa de acero inoxidable y esfera minimalista. Resistente al agua."
     }
   ]
 }
