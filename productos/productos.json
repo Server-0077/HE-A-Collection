@@ -1,0 +1,60 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Anillo Solitario Dorado",
+      "precio": 45.00,
+      "imagen": "111.png",
+      "descripcion": "Anillo de oro laminado de 18k con diseño solitario clásico. Ideal para ocasiones especiales. Talla ajustable."
+    },
+    {
+      "id": 2,
+      "nombre": "Collar Perla Elegante",
+      "precio": 38.50,
+      "imagen": "111.png",
+      "descripcion": "Collar de perlas cultivadas con cierre de plata 925. Longitud de 45 cm. Acabado satinado premium."
+    },
+    {
+      "id": 3,
+      "nombre": "Pulsera Eslabones Plateada",
+      "precio": 32.00,
+      "imagen": "111.png",
+      "descripcion": "Pulsera de eslabones en plata 925 con cierre de seguridad. Diseño atemporal y versátil."
+    },
+    {
+      "id": 4,
+      "nombre": "Aretes Diamante Brillante",
+      "precio": 28.75,
+      "imagen": "111.png",
+      "descripcion": "Aretes tipo stud con cristales de zirconia cúbica. Montura en oro blanco laminado."
+    },
+    {
+      "id": 5,
+      "nombre": "Set Anillo y Collar",
+      "precio": 72.00,
+      "imagen": "111.png",
+      "descripcion": "Conjunto coordinado de anillo y collar en tono dorado rosado. Presentación en estuche de regalo."
+    },
+    {
+      "id": 6,
+      "nombre": "Reloj Pulsera Clásico",
+      "precio": 95.00,
+      "imagen": "111.png",
+      "descripcion": "Reloj de pulsera con correa de acero inoxidable y esfera minimalista. Resistente al agua."
+    },
+    {
+      "id": 7,
+      "nombre": "Reloj Pulsera Clásico",
+      "precio": 95.00,
+      "imagen": "111.png",
+      "descripcion": "Reloj de pulsera con correa de acero inoxidable y esfera minimalista. Resistente al agua."
+    },
+    {
+      "id": 8,
+      "nombre": "Reloj Pulsera Clásico",
+      "precio": 95.00,
+      "imagen": "111.png",
+      "descripcion": "Reloj de pulsera con correa de acero inoxidable y esfera minimalista. Resistente al agua."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+<!-- 
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HE&A Collection — Administración</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <section class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <div class="login-card__header">
+        <span class="logo__mark">HE&A</span>
+        <span class="logo__sub">Administración</span>
+      </div>
+      <p class="login-card__desc">Ingresa tus credenciales para acceder al panel.</p>
+      <form id="loginForm" class="login-form">
+        <div class="form-group">
+          <label for="loginUsuario">Usuario</label>
+          <input type="text" id="loginUsuario" required placeholder="Usuario" autocomplete="username">
+        </div>
+        <div class="form-group">
+          <label for="loginContrasena">Contraseña</label>
+          <input type="password" id="loginContrasena" required placeholder="Contraseña" autocomplete="current-password">
+        </div>
+        <p class="login-error hidden" id="loginError">Usuario o contraseña incorrectos.</p>
+        <button type="submit" class="btn btn--gold btn--full">Iniciar sesión</button>
+      </form>
+      <a href="index.html" class="login-card__back">← Volver al catálogo</a>
+    </div>
+  </section>
+
+  
+  <div class="hidden" id="adminApp">
+    <header class="header">
+      <div class="header__inner">
+        <div class="logo">
+          <span class="logo__mark">HE&A</span>
+          <span class="logo__sub">Administración</span>
+        </div>
+        <div class="header__actions">
+          <a href="index.html" class="btn btn--outline btn--sm">Ver catálogo</a>
+          <button class="btn btn--outline btn--sm" id="logoutBtn">Cerrar sesión</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="admin">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Panel de Administración</h2>
+          <p class="section-subtitle">Gestiona el catálogo de productos (cambios en sesión actual)</p>
+        </div>
+
+        <div class="admin-layout">
+          <div class="admin-form-card">
+            <h3 class="admin-form__title" id="adminFormTitle">Agregar Producto</h3>
+            <form id="adminForm" class="admin-form">
+              <input type="hidden" id="adminProductId">
+              <div class="form-group">
+                <label for="adminNombre">Nombre</label>
+                <input type="text" id="adminNombre" required placeholder="Nombre del producto">
+              </div>
+              <div class="form-group">
+                <label for="adminPrecio">Precio ($)</label>
+                <input type="number" id="adminPrecio" required min="0" step="0.01" placeholder="0.00">
+              </div>
+              <div class="form-group">
+                <label for="adminImagen">Nombre de imagen</label>
+                <input type="text" id="adminImagen" required placeholder="ej: anillo-dorado.jpg">
+                <p class="form-hint">La imagen debe estar en la carpeta <strong>img/</strong></p>
+              </div>
+              <div class="form-group">
+                <label for="adminDescripcion">Descripción</label>
+                <textarea id="adminDescripcion" required rows="3" placeholder="Descripción del producto"></textarea>
+              </div>
+              <div class="admin-form__actions">
+                <button type="submit" class="btn btn--gold" id="adminSubmitBtn">Agregar</button>
+                <button type="button" class="btn btn--outline hidden" id="adminCancelBtn">Cancelar</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="admin-table-card">
+            <h3 class="admin-form__title">Productos Registrados</h3>
+            <div class="admin-table-wrap">
+              <table class="admin-table" id="adminTable">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="adminTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__brand">HE&A Collection</p>
+        <p class="footer__copy">&copy; 2026 HE&A Collection. Panel de administración.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
+-->
